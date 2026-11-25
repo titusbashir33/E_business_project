@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FreshBite Campus Mart — E-Commerce Prototype</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥗</text></svg>" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#/" class="logo">🥗 FreshBite <span class="logo-sub">Campus Mart</span></a>
+      <nav class="main-nav">
+        <a href="#/" data-nav="home">Shop</a>
+        <a href="#/cart" data-nav="cart" class="cart-nav">Cart <span class="cart-count" id="cart-count">0</span></a>
+        <a href="#/orders" data-nav="orders">My Orders</a>
+        <a href="#/kiosk" data-nav="kiosk">Kiosk Dashboard</a>
+        <a href="#/admin" data-nav="admin">Admin</a>
+        <a href="#/login" data-nav="login" class="nav-btn">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="app">
+    <!-- Views are rendered here by app.js -->
+  </main>
+
+  <footer class="site-footer">
+    <p>FreshBite Campus Mart Uganda Christian University </p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
