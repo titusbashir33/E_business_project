@@ -2,7 +2,7 @@
 window.FRESHBITE_DATA = {
   users: [
     { id: 1, name: "Titus Bashir", email: "titus22@gmail.com", password: "Ibrahim288", role: "customer" },
-    { id: 2, name: "Ben Okello", email: "ben@demo.local", password: "Demo123!", role: "customer" },
+    { id: 2, name: "Emmanuel Abindabyamu", email: "abindabyamuemanuel@gmail.com", password: "Emma@2020", role: "customer" },
     { id: 3, name: "Kiosk Operator", email: "kiosk@demo.local", password: "Demo123!", role: "operator" },
     { id: 4, name: "Admin User", email: "admin@demo.local", password: "Admin123!", role: "admin" }
   ],
